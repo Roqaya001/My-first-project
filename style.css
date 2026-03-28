@@ -1,0 +1,208 @@
+*{  font-family: "Rozha One", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color:#7F5539;}
+
+
+body{background-color:#faf5f0;}
+
+
+.menu{
+  list-style-type: none;
+  font-size: 17px;
+  font-weight: 8000;
+  font-style: bold;
+  background-color:#EDE0D4;
+  padding: 20px;
+  margin: 0px 0px;
+  border-radius: 8px;
+  box-shadow: 0px 7px 10px rgb(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: flex-end;
+  position: sticky;
+  top: 0px;
+  z-index: 100;
+}
+
+.menu_item{
+  display: inline;
+  padding: 0px 30px
+}
+
+.banner_img{
+    width: 100%;
+    height: auto;
+    position: center;
+    border-radius: 8px;
+    margin:25px 4px 0px 0px}
+
+
+.woman{
+    height: 300px;
+    width: 450px;
+    border-radius: 50px;
+
+  }
+.heading11{
+  display: flex;
+  justify-content: center;
+  margin: 10px 0px;
+}
+
+.principal_everything{
+  display: flex;
+  align-items:center;      /* vertically aligns text & image */
+  justify-content: center;  /* centers them horizontally */
+  gap: 50px;
+  flex-direction: row;
+  margin-bottom: 20px;
+}
+
+
+.all_categories{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;}
+
+.all_categoriess{
+    background-color:#EDE0D4;
+    border-radius: 8px;
+    border: 5px solid #E6CCB2;
+  }
+.Categories_img{
+  display: flex;
+  justify-content: center;
+  position: center;
+  width: 270px;
+  height: 270px;
+  border-radius: 80px;}
+
+
+.categoriess{
+  display: flex;
+  justify-content: center;
+  position: center;}
+
+.top_product_img{
+  width: 250px;
+  height: auto;
+  border-radius: 80px;
+  border: 5px solid #EDE0D4;
+  } 
+
+.top_products_images{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+.toptop{
+  display: flex;
+  justify-content: center;
+  position: center;}
+h3{
+  font-family: "Rozha One", serif;
+  font-size: 25px;
+  font-weight: 1000;
+  font-style: bold;
+}
+
+h4{
+  font-family: "Rozha One", serif;
+  font-size: 17px;
+  font-weight: 1000;
+  font-style: normal;
+}
+
+a{
+  text-decoration: none;
+}
+
+@media (min-width:320px) and (max-width:600px){
+
+body {
+  margin: 0;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  list-style: none;
+  padding: 10px;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  list-style-type: none;
+  font-size: 15px;
+  font-weight: 8000;
+  font-style: bold;
+}
+
+.menu_item {
+  padding: 10px;
+}
+
+.menu_item a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.banner {
+  width: 100%;
+  height: auto;
+}
+
+
+
+.principal_everything {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.section_img {
+  width: 100%;
+  height: auto;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* ===================== */
+/* Categories */
+/* ===================== */
+
+.categoriess {
+  padding: 20px;
+}
+
+.category_all{
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.Categories_img {
+  width: 100px;
+  height: auto;
+}
+
+/* ===================== */
+/* Top Products */
+/* ===================== */
+
+.top_products_images {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.top_product_img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 40px;
+}
+}

@@ -1,0 +1,46 @@
+body{background-color:#faf5f0;
+     background-image: url('images/BANNER.png')}
+
+*{  font-family: "Noto Serif Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style: normal;
+    color:#7F5539;}
+
+.signup_inputs{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.sign_input{
+  width: 200px;
+}
+
+.signup_form{
+  justify-content: center;
+  background-color: rgba(230, 204, 178, 0.4);
+  width: 700px;
+  padding-bottom: 10px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 200px}
+
+.signup_btn{
+  background-color:#7F5539;
+  font-size: large;
+  color: rgb(230, 204, 178);
+  width: 200px;
+  height: 30px;
+  margin-top: 10px;
+  transition-property: background-color, color;
+  transition-duration: 0.1s;
+  transition-timing-function: linear;
+
+}
+
+.signup_btn:hover{
+  background-color:#faf5f0;
+  color:#7F5539;
+}

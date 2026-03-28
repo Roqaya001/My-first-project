@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cart</title>
+        <meta name="description" content="Online store offering a variety of top quality, elegant, and comfortable shoes."/>
+        <meta charset="UTF-8">
+        <style>
+
+        </style>
+        <link/rel="stylesheet" types="type/css" href="cart.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&display=swap" rel="stylesheet">
+    </head>
+    <body>
+
+<!--this is the menuuuu-->
+
+<ul class="menu">
+    <li class="menu_item">Home</li>
+    <li class="menu_item">About</li>
+    <li class="menu_item"><a href="#categories"> Categories</li></a>
+    <li class="menu_item"><a href="#topproducts"> Top Products</li></a>
+    <li class="menu_item"><a href="../First_web/cart1.html" target="_blank">Cart</li></a> 
+    <li class="menu_item"><a href="../First_web/signup.html" target="_blank">Sign Up</li></a> 
+</ul>
+<div class="cart_wrapper">
+  <form class="client_info">
+    <h1 class="cart_h1">Client Information</h1>
+    <h3 class="cart_h3">Fill the following form</h3>
+
+    <div class="grid_container">
+      <div class="cart_info_inputs">
+        <label for="firstname">First name</label>
+        <input type="text" id="firstname" name="first name" placeholder="first name..">
+      </div>
+
+      <div class="cart_info_inputs">
+        <label for="lastname">Last name</label>
+        <input type="text" id="lastname" name="last name" placeholder="last name..">
+      </div>
+
+      <div class="cart_info_inputs">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="e-mail" placeholder="e-mail ..">
+      </div>
+
+      <div class="cart_info_inputs">
+        <label for="phone">Phone number</label>
+        <input type="number" id="phone" name="phone number" placeholder="phone number..">
+      </div>
+
+      <div class="cart_info_inputs">
+        <label for="city">City</label>
+        <select id="city" name="city">
+          <option value="">-Please choose an option-</option>
+    <option value="1">01 - Adrar</option>
+
+    <option value="2">02 - Chlef</option>
+
+    <option value="3">03 - Laghouat</option>
+
+    <option value="4">04 - Oum El Bouaghi</option>
+
+    <option value="5">05 - Batna</option>
+
+    <option value="6">06 - Béjaïa</option>
+
+    <option value="7">07 - Biskra</option>
+
+    <option value="8">08 - Béchar</option>
+
+    <option value="9">09 - Blida</option>
+
+    <option value="10">10 - Bouira</option>
+
+    <option value="11">11 - Tamanrasset</option>
+
+    <option value="12">12 - Tébessa</option>
+
+    <option value="13">13 - Tlemcen</option>
+
+    <option value="14">14 - Tiaret</option>
+
+    <option value="15">15 - Tizi Ouzou</option>
+
+    <option value="16">16 - Algiers (Alger)</option>
+
+    <option value="17">17 - Djelfa</option>
+
+    <option value="18">18 - Jijel</option>
+
+    <option value="19">19 - Sétif</option>
+
+    <option value="20">20 - Saïda</option>
+
+    <option value="21">21 - Skikda</option>
+
+    <option value="22">22 - Sidi Bel Abbès</option>
+
+    <option value="23">23 - Annaba</option>
+
+    <option value="24">24 - Guelma</option>
+
+    <option value="25">25 - Constantine</option>
+
+    <option value="26">26 - Médéa</option>
+
+    <option value="27">27 - Mostaganem</option>
+
+    <option value="28">28 - M'Sila</option>
+
+    <option value="29">29 - Mascara</option>
+
+    <option value="30">30 - Ouargla</option>
+
+    <option value="31">31 - Oran</option>
+
+    <option value="32">32 - El Bayadh</option>
+
+    <option value="33">33 - Illizi</option>
+
+    <option value="34">34 - Bordj Bou Arréridj</option>
+
+    <option value="35">35 - Boumerdès</option>
+
+    <option value="36">36 - El Tarf</option>
+
+    <option value="37">37 - Tindouf</option>
+
+    <option value="38">38 - Tissemsilt</option>
+
+    <option value="39">39 - El Oued</option>
+
+    <option value="40">40 - Khenchela</option>
+
+    <option value="41">41 - Souk Ahras</option>
+
+    <option value="42">42 - Tipaza</option>
+
+    <option value="43">43 - Mila</option>
+
+    <option value="44">44 - Aïn Defla</option>
+
+    <option value="45">45 - Naâma</option>
+
+    <option value="46">46 - Aïn Témouchent</option>
+
+    <option value="47">47 - Ghardaïa</option>
+
+    <option value="48">48 - Relizane</option>
+
+    <option value="49">49 - El M'Ghair</option>
+
+    <option value="50">50 - El Meniaa</option>
+
+    <option value="51">51 - Ouled Djellal</option>
+
+    <option value="52">52 - Bordj Baji Mokhtar</option>
+
+    <option value="53">53 - Béni Abbès</option>
+
+    <option value="54">54 - Timimoun</option>
+
+    <option value="55">55 - Touggourt</option>
+
+    <option value="56">56 - Djanet</option>
+
+    <option value="57">57 - In Salah</option>
+
+    <option value="58">58 - In Guezzam</option>
+        </select>
+      </div>
+
+      <div class="cart_info_inputs">
+        <label for="address">Address</label>
+        <input type="text" id="address" name="address" placeholder="address..">
+      </div>
+    </div>
+  </form>
+</div>
+
+
+<table>
+  <tr>
+    <th>Product</th>
+    <th>Quantity</th>
+    <th>Price</th>
+  </tr>
+  <tr>
+      <td>
+    <img class="product1" src="images/kids shoes/converse.jpg" alt="product1"/>
+      </td>
+      <td>2</td>
+      <td>£440</td>
+  </tr>
+    <tr>
+      <td>
+    <img class="product2" src="images/women shoes/grunge shoes.jpg" alt="product2">
+      </td>
+      <td>1</td>
+      <td>£200</td>
+  </tr>
+    <tr>
+      <td>
+    <img class="product3" src="images/socks/cherry kids socks.jpg" alt="product3">
+      </td>
+      <td>2</td>
+      <td>£50</td>
+  </tr>
+</body>
+</html>
